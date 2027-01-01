@@ -16,7 +16,7 @@
     "pack": "node scripts/pack.js"
   },
   "devDependencies": {
-    "@vercel/ncc": "^0.45.0",
+    "@vercel/ncc": "^0.45.1",
     "@eslint/js": "^10.0.1",
     "eslint": "^10.16.0",
     "jest": "^30.5.2"
